@@ -1,1 +1,1 @@
-* Todas as funções de editar, quando salvar retornam para index da entidade
+* Todas as funções de editar, quando salvas retornam para index da entidade
